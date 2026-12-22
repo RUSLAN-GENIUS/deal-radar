@@ -61,3 +61,15 @@ def test_invalid_product_id_raises_exception():
 
     with pytest.raises(InvalidPriceDataError):
         db.record_price("", 1000)
+
+def test_boolean_price_raises_exception():
+    db = Database()
+
+    with pytest.raises(InvalidPriceDataError):
+        db.record_price("phone", True)
+
+def test_boolean_price_raises_exception():
+    db = Database()
+
+    with pytest.raises(InvalidPriceDataError):
+        db.record_price("phone", True)
